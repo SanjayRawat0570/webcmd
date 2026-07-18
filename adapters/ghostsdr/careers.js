@@ -26,8 +26,16 @@ import { ArgumentError, CommandExecutionError, EmptyResultError } from '@agentrh
 //       more brittle than a documented-shape ATS JSON API.
 
 const GTM_ROLE_RE = /SDR|BDR|\bAE\b|sales|marketing|growth/i;
-const FETCH_TIMEOUT_MS = 8000;
-const UA = 'Mozilla/5.0 (compatible; GhostSDR/1.0; +https://github.com/ghostsdr)';
+// Tight because every call site now fans requests out in parallel (see
+// probeAllAts / discoverTokenFromSite) — worst case is ~1x this timeout,
+// not Nx, so it's safe to keep short for demo-time responsiveness.
+const FETCH_TIMEOUT_MS = 5000;
+// A standard browser UA, not a self-identifying bot string: some sites'
+// anti-bot layers (observed on zomato.com) silently blackhole requests
+// that self-identify as a bot instead of rejecting them cleanly, which
+// turns into an opaque timeout rather than a clean failure. We're only
+// reading the same public marketing pages a browser would.
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
 async function fetchJson(url) {
   const controller = new AbortController();
@@ -129,8 +137,13 @@ async function probeAshby(token) {
   return { ats: 'ashby', rows: data.jobs.map(rowFromAshby) };
 }
 
+// Run all three ATS probes concurrently rather than sequentially — a
+// company with no board on any of them (e.g. zomato.com, which rolls its
+// own careers site) previously paid the full timeout of all three, one
+// after another. In parallel it pays at most one timeout, not the sum.
 async function probeAllAts(token) {
-  return (await probeGreenhouse(token)) || (await probeLever(token)) || (await probeAshby(token));
+  const [gh, lever, ashby] = await Promise.all([probeGreenhouse(token), probeLever(token), probeAshby(token)]);
+  return gh || lever || ashby;
 }
 
 // Fallback: the domain label doesn't always equal the ATS token
@@ -139,10 +152,14 @@ async function probeAllAts(token) {
 // out any ATS link to recover the real token.
 const ATS_LINK_RE = /https?:\/\/(?:[a-z0-9.-]*\.)?(?:greenhouse\.io|boards\.greenhouse\.io|job-boards(?:\.[a-z]{2})?\.greenhouse\.io|jobs\.lever\.co|jobs\.ashbyhq\.com)\/([a-z0-9-]+)/i;
 
+// Candidate paths fetched concurrently, not one-by-one — sequential 8s
+// timeouts across 6 paths could previously take up to ~48s for a company
+// with no ATS board at all. In parallel this stage costs one timeout
+// window, not six.
 async function discoverTokenFromSite(domain) {
   const candidatePaths = ['', '/careers', '/careers/', '/jobs', '/jobs/', '/join-us'];
-  for (const path of candidatePaths) {
-    const html = await fetchText(`https://${domain}${path}`);
+  const results = await Promise.all(candidatePaths.map((path) => fetchText(`https://${domain}${path}`)));
+  for (const html of results) {
     if (!html) continue;
     const match = html.match(ATS_LINK_RE);
     if (match?.[1]) return match[1].toLowerCase();

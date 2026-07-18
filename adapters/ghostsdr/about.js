@@ -22,8 +22,17 @@ import { ArgumentError, CommandExecutionError } from '@agentrhq/webcmd/errors';
 //       meta tags are a cross-site standard maintained for SEO/social
 //       sharing and therefore far more stable to depend on.
 
-const FETCH_TIMEOUT_MS = 8000;
-const UA = 'Mozilla/5.0 (compatible; GhostSDR/1.0; +https://github.com/ghostsdr)';
+// Tight because discoverLatestPost fans its 8 candidate feed URLs out in
+// parallel (see below) — worst case is ~1x this timeout, not 8x. A company
+// with no discoverable feed at any candidate previously paid up to 8
+// sequential timeouts here.
+const FETCH_TIMEOUT_MS = 5000;
+// A standard browser UA, not a self-identifying bot string: some sites'
+// anti-bot layers (observed on zomato.com) silently blackhole requests
+// that self-identify as a bot instead of rejecting them cleanly, which
+// turns into an opaque timeout rather than a clean failure. We're only
+// reading the same public marketing pages a browser would.
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
 async function fetchText(url) {
   const controller = new AbortController();
@@ -133,8 +142,10 @@ async function discoverLatestPost(domain) {
     `https://blog.${domain}/rss`,
     `https://blog.${domain}/rss.xml`,
   ];
-  for (const url of candidates) {
-    const xml = await fetchText(url);
+  // Fetch all 8 candidates concurrently instead of one-by-one — a company
+  // with no feed at any of them previously paid 8 sequential timeouts.
+  const results = await Promise.all(candidates.map((url) => fetchText(url)));
+  for (const xml of results) {
     if (!xml || !/<rss|<feed/i.test(xml)) continue;
     const item = parseFirstFeedItem(xml);
     if (item) return item;

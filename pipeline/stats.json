@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-07-18T08:38:00.677Z",
+  "generated_at": "2026-07-18T09:00:52.611Z",
   "companies": [
     {
       "domain": "groww.in",
       "first_live_ms": 14469,
-      "fastest_cached_ms": 7,
-      "speedup": 2067,
-      "cached_run_count": 2,
-      "est_tokens_saved": 36000
+      "fastest_cached_ms": 6,
+      "speedup": 2411.5,
+      "cached_run_count": 3,
+      "est_tokens_saved": 54000
     },
     {
       "domain": "postman.com",
@@ -24,11 +24,19 @@
       "speedup": 2522.2,
       "cached_run_count": 2,
       "est_tokens_saved": 36000
+    },
+    {
+      "domain": "zomato.com",
+      "first_live_ms": 28182,
+      "fastest_cached_ms": null,
+      "speedup": null,
+      "cached_run_count": 0,
+      "est_tokens_saved": 0
     }
   ],
-  "total_cached_runs": 6,
-  "total_runs": 15,
-  "est_total_tokens_saved": 108000,
-  "est_total_usd_saved": 0.32,
+  "total_cached_runs": 7,
+  "total_runs": 19,
+  "est_total_tokens_saved": 126000,
+  "est_total_usd_saved": 0.38,
   "note": "Estimate only — illustrates the \"record once, execute forever\" story; webcmd itself is not token-metered."
 }

@@ -16,28 +16,28 @@
       "https://the-ken.com/newsletters/two-by-two/groww-beat-every-odd-to-get-here-now-what/"
     ],
     "dossier_summary": "Groww — Groww - Online Demat, Trading and Direct Mutual Fund Investment in India 6 GTM role(s) open.",
-    "draft_dm": "Hi [Name], saw that Groww is hiring 6 GTM roles right now, including \"Associate - Content (Digest)\"—congrats on the momentum! Scaling a GTM engine comes with a lot of moving parts. We help teams ramp new hires faster and keep messaging consistent. \n\nWould you be open to a brief, casual chat next week to see if we might be a helpful resource for your expansion?",
-    "draft_source": "cached",
+    "draft_dm": "Hi [Name], noticed Groww is hiring 6 GTM roles right now, including \"Associate - Content (Digest)\"—congrats on the growth! Often, when GTM teams expand like this, keeping content production consistent and new hires aligned is a focus. We help growing teams streamline their GTM content workflows so nothing slows down. \n\nWould you be open to a casual, 10-minute chat next week to see if we might be helpful?",
+    "draft_source": "gemini-api",
     "status": "drafted",
-    "timestamp": "2026-07-18T08:40:15.082Z",
+    "timestamp": "2026-07-18T08:59:54.791Z",
     "stages": {
       "careers": {
-        "source": "cached",
-        "duration_ms": 2,
+        "source": "live",
+        "duration_ms": 3161,
         "error": null
       },
       "about": {
-        "source": "cached",
-        "duration_ms": 2,
+        "source": "live",
+        "duration_ms": 1438,
         "error": null
       },
       "enrichment": {
-        "source": "cached",
-        "duration_ms": 1
+        "source": "live",
+        "duration_ms": 2528
       },
       "draft": {
-        "source": "cached",
-        "duration_ms": 1
+        "source": "gemini-api",
+        "duration_ms": 5972
       }
     }
   },
@@ -177,6 +177,43 @@
       "draft": {
         "source": "cached",
         "duration_ms": 2
+      }
+    }
+  },
+  {
+    "company": "Zomato",
+    "domain": "zomato.com",
+    "signal": "no GTM hiring signal detected",
+    "has_signal": false,
+    "evidence_urls": [
+      "http://blog.zomato.com/post/160791675411/security-notice",
+      "https://techcrunch.com/2020/01/20/uber-sells-food-delivery-business-in-india-to-zomato/",
+      "https://techcrunch.com/2019/12/15/ubereats-india-zomato/",
+      "https://zomato.com"
+    ],
+    "dossier_summary": "Zomato — Zomato - India’s #1 Food delivery app No GTM roles detected.",
+    "draft_dm": "Hi [First Name], seeing how Zomato describes itself as \"Zomato - India’s #1 Food delivery app\", keeping millions of hungry users happy must require incredible coordination. We’ve been helping high-scale consumer platforms streamline their app performance to ensure seamless checkout experiences. I’d love to share how we’ve helped similar market leaders scale their backend operations. Would you be open to a casual, 10-minute chat next week?",
+    "draft_source": "gemini-api",
+    "status": "drafted",
+    "timestamp": "2026-07-18T08:59:25.049Z",
+    "stages": {
+      "careers": {
+        "source": "failed",
+        "duration_ms": 4324,
+        "error": "no public careers data found for zomato.com (no Greenhouse/Lever/Ashby board detected)"
+      },
+      "about": {
+        "source": "live",
+        "duration_ms": 2120,
+        "error": null
+      },
+      "enrichment": {
+        "source": "live",
+        "duration_ms": 1762
+      },
+      "draft": {
+        "source": "gemini-api",
+        "duration_ms": 6012
       }
     }
   }

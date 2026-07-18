@@ -31,7 +31,8 @@ function printHelp() {
 Usage:
   ghostsdr run --company <domain> [--cached] [--demo]   Run the 4-stage signal->research->draft->file pipeline
   ghostsdr board                                          Print the leads pipeline as a table
-  ghostsdr stats                                           Show first-run vs cached-run speed + savings
+  ghostsdr stats [--json [path]]                          Show first-run vs cached-run speed + savings
+                                                            (--json also writes pipeline/stats.json for dashboard.html)
 
 Examples:
   ghostsdr run --company groww.in
@@ -39,6 +40,7 @@ Examples:
   ghostsdr run --company groww.in --demo
   ghostsdr board
   ghostsdr stats
+  ghostsdr stats --json
 `);
 }
 
@@ -58,7 +60,7 @@ async function main() {
       boardCommand();
       break;
     case 'stats':
-      statsCommand();
+      statsCommand({ json: flags.json ?? false });
       break;
     case undefined:
     case '--help':

@@ -239,7 +239,7 @@
     bar.innerHTML = '<span>Data:</span>' + FILES.map((f) => {
       const loaded = state[f.key] !== null;
       const status = loaded ? `<span class="ok">✓ ${esc(f.label)}</span>` : `<span class="missing">✗ ${esc(f.label)}</span>`;
-      return `<label>${status}<input type="file" accept="application/json" data-key="${f.key}"></label>`;
+      return `<label>${status}<input type="file" accept=".json,application/json" data-key="${f.key}"></label>`;
     }).join('');
     bar.querySelectorAll('input[type=file]').forEach((input) => {
       input.addEventListener('change', async (e) => {

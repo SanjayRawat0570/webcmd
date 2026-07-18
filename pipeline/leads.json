@@ -1,0 +1,183 @@
+[
+  {
+    "company": "Groww",
+    "domain": "groww.in",
+    "signal": "hiring 6 GTM role(s)",
+    "has_signal": true,
+    "evidence_urls": [
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4880153101",
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4774341101",
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4774342101",
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4819749101",
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4771440101",
+      "https://job-boards.eu.greenhouse.io/groww/jobs/4868898101",
+      "https://growwwkit.com/",
+      "https://techcrunch.com/2020/09/09/groww-an-investment-app-for-millennials-in-india-raises-30m-led-by-yc-continuity/",
+      "https://the-ken.com/newsletters/two-by-two/groww-beat-every-odd-to-get-here-now-what/"
+    ],
+    "dossier_summary": "Groww — Groww - Online Demat, Trading and Direct Mutual Fund Investment in India 6 GTM role(s) open.",
+    "draft_dm": "Noticed Groww is expanding its GTM team with 6 new roles right now, including the Associate - Content (Digest) position. With that focus on scaling your audience reach, keeping your distribution channels automated and seamless is likely top of mind. We help fast-growing fintechs optimize their content performance analytics so new hires can hit the ground running with actionable insights. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_source": "webcmd-gemini",
+    "status": "drafted",
+    "timestamp": "2026-07-18T08:03:00.145Z",
+    "stages": {
+      "careers": {
+        "source": "cached",
+        "duration_ms": 1757,
+        "error": null
+      },
+      "about": {
+        "source": "live",
+        "duration_ms": 1768,
+        "error": null
+      },
+      "enrichment": {
+        "source": "live",
+        "duration_ms": 1813
+      },
+      "draft": {
+        "source": "webcmd-gemini",
+        "duration_ms": 6136
+      }
+    }
+  },
+  {
+    "company": "Postman",
+    "domain": "postman.com",
+    "signal": "hiring 64 GTM role(s)",
+    "has_signal": true,
+    "evidence_urls": [
+      "https://job-boards.greenhouse.io/postman/jobs/7762097003",
+      "https://job-boards.greenhouse.io/postman/jobs/7801476003",
+      "https://job-boards.greenhouse.io/postman/jobs/6561542003",
+      "https://job-boards.greenhouse.io/postman/jobs/7491395003",
+      "https://job-boards.greenhouse.io/postman/jobs/6688721003",
+      "https://job-boards.greenhouse.io/postman/jobs/7560630003",
+      "https://job-boards.greenhouse.io/postman/jobs/7491378003",
+      "https://job-boards.greenhouse.io/postman/jobs/7748732003",
+      "https://job-boards.greenhouse.io/postman/jobs/7770445003",
+      "https://job-boards.greenhouse.io/postman/jobs/7740389003",
+      "https://job-boards.greenhouse.io/postman/jobs/7789144003",
+      "https://job-boards.greenhouse.io/postman/jobs/7529471003",
+      "https://job-boards.greenhouse.io/postman/jobs/7528374003",
+      "https://job-boards.greenhouse.io/postman/jobs/7699287003",
+      "https://job-boards.greenhouse.io/postman/jobs/7676198003",
+      "https://job-boards.greenhouse.io/postman/jobs/7741948003",
+      "https://job-boards.greenhouse.io/postman/jobs/7686751003",
+      "https://job-boards.greenhouse.io/postman/jobs/6676368003",
+      "https://job-boards.greenhouse.io/postman/jobs/7784659003",
+      "https://job-boards.greenhouse.io/postman/jobs/7691477003",
+      "https://job-boards.greenhouse.io/postman/jobs/7741989003",
+      "https://job-boards.greenhouse.io/postman/jobs/7691486003",
+      "https://job-boards.greenhouse.io/postman/jobs/7676842003",
+      "https://job-boards.greenhouse.io/postman/jobs/7528350003",
+      "https://job-boards.greenhouse.io/postman/jobs/7528361003",
+      "https://job-boards.greenhouse.io/postman/jobs/7689262003",
+      "https://job-boards.greenhouse.io/postman/jobs/7761719003",
+      "https://job-boards.greenhouse.io/postman/jobs/7671645003",
+      "https://job-boards.greenhouse.io/postman/jobs/7766503003",
+      "https://job-boards.greenhouse.io/postman/jobs/7595710003",
+      "https://job-boards.greenhouse.io/postman/jobs/7673923003",
+      "https://job-boards.greenhouse.io/postman/jobs/7673948003",
+      "https://job-boards.greenhouse.io/postman/jobs/7673949003",
+      "https://job-boards.greenhouse.io/postman/jobs/7673950003",
+      "https://job-boards.greenhouse.io/postman/jobs/7720865003",
+      "https://job-boards.greenhouse.io/postman/jobs/7720919003",
+      "https://job-boards.greenhouse.io/postman/jobs/7762631003",
+      "https://job-boards.greenhouse.io/postman/jobs/7762645003",
+      "https://job-boards.greenhouse.io/postman/jobs/7544569003",
+      "https://job-boards.greenhouse.io/postman/jobs/6521250003",
+      "https://job-boards.greenhouse.io/postman/jobs/7722310003",
+      "https://job-boards.greenhouse.io/postman/jobs/7722311003",
+      "https://job-boards.greenhouse.io/postman/jobs/7722321003",
+      "https://job-boards.greenhouse.io/postman/jobs/7559037003",
+      "https://job-boards.greenhouse.io/postman/jobs/7713692003",
+      "https://job-boards.greenhouse.io/postman/jobs/7780627003",
+      "https://job-boards.greenhouse.io/postman/jobs/7768687003",
+      "https://job-boards.greenhouse.io/postman/jobs/7611208003",
+      "https://job-boards.greenhouse.io/postman/jobs/7701221003",
+      "https://job-boards.greenhouse.io/postman/jobs/7603159003",
+      "https://job-boards.greenhouse.io/postman/jobs/7637729003",
+      "https://job-boards.greenhouse.io/postman/jobs/7696833003",
+      "https://job-boards.greenhouse.io/postman/jobs/7773486003",
+      "https://job-boards.greenhouse.io/postman/jobs/7790835003",
+      "https://job-boards.greenhouse.io/postman/jobs/7729921003",
+      "https://job-boards.greenhouse.io/postman/jobs/7787359003",
+      "https://job-boards.greenhouse.io/postman/jobs/7689499003",
+      "https://job-boards.greenhouse.io/postman/jobs/7518513003",
+      "https://job-boards.greenhouse.io/postman/jobs/7519682003",
+      "https://job-boards.greenhouse.io/postman/jobs/7790832003",
+      "https://job-boards.greenhouse.io/postman/jobs/7799709003",
+      "https://job-boards.greenhouse.io/postman/jobs/7748716003",
+      "https://job-boards.greenhouse.io/postman/jobs/7528077003",
+      "https://job-boards.greenhouse.io/postman/jobs/7699288003",
+      "https://blog.postman.com/postman-live-sessions-for-pair-debugging-apis/",
+      "https://www.usebruno.com/",
+      "https://restfox.dev",
+      "https://hoppscotch.io/"
+    ],
+    "dossier_summary": "Postman — Postman: The World's Leading API Platform | Sign Up for Free 64 GTM role(s) open. Latest post: \"Postman Live Sessions for Pair Debugging APIs\".",
+    "draft_dm": "Noticed Postman is massively expanding the GTM team with 64 new roles right now, including the Account Development Representative position. With that level of rapid scale, keeping your new reps equipped with high-intent pipeline data is likely top of mind. We help developer-facing platforms pinpoint high-value accounts early so outbound teams hit the ground running. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_source": "cached",
+    "status": "drafted",
+    "timestamp": "2026-07-18T08:02:39.575Z",
+    "stages": {
+      "careers": {
+        "source": "cached",
+        "duration_ms": 3,
+        "error": null
+      },
+      "about": {
+        "source": "cached",
+        "duration_ms": 1,
+        "error": null
+      },
+      "enrichment": {
+        "source": "cached",
+        "duration_ms": 2
+      },
+      "draft": {
+        "source": "cached",
+        "duration_ms": 1
+      }
+    }
+  },
+  {
+    "company": "PhonePe",
+    "domain": "phonepe.com",
+    "signal": "hiring 2 GTM role(s)",
+    "has_signal": true,
+    "evidence_urls": [
+      "https://job-boards.greenhouse.io/phonepe/jobs/7650503003",
+      "https://job-boards.greenhouse.io/phonepe/jobs/7799538003",
+      "https://techcrunch.com/2020/11/02/walmarts-phonepe-zips-past-google-pay-in-india-as-upi-tops-2-billion-monthly-transactions/",
+      "https://techcrunch.com/2023/09/22/phonepe-indus-appstore-walmart/",
+      "https://techcrunch.com/2023/04/23/walmart-backed-phonepe-set-to-challenge-googles-dominance-with-app-store-in-india/"
+    ],
+    "dossier_summary": "PhonePe — PhonePe: UPI Payments, Investment, Insurance, Recharges, DTH & More 2 GTM role(s) open.",
+    "draft_dm": "Noticed PhonePe is expanding its GTM team with 2 new roles right now, including an AI Creative Lead. It’s exciting to see you blending AI with your growth strategy. With that focus on scaling next-gen marketing, optimizing your creative asset workflow is likely top of mind. We help enterprise fintechs automate localized campaign production at scale. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_source": "cached",
+    "status": "drafted",
+    "timestamp": "2026-07-18T08:02:39.718Z",
+    "stages": {
+      "careers": {
+        "source": "cached",
+        "duration_ms": 2,
+        "error": null
+      },
+      "about": {
+        "source": "cached",
+        "duration_ms": 1,
+        "error": null
+      },
+      "enrichment": {
+        "source": "cached",
+        "duration_ms": 2
+      },
+      "draft": {
+        "source": "cached",
+        "duration_ms": 1
+      }
+    }
+  }
+]

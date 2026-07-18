@@ -1,0 +1,17 @@
+{
+  "name": "ghostsdr",
+  "version": "1.0.0",
+  "description": "GhostSDR — an AI sales rep with a memory, built on webcmd. Record once, execute forever.",
+  "type": "module",
+  "bin": {
+    "ghostsdr": "./bin/ghostsdr.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/ghostsdr.js"
+  },
+  "dependencies": {},
+  "license": "UNLICENSED"
+}

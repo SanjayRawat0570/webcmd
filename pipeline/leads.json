@@ -216,5 +216,42 @@
         "duration_ms": 6012
       }
     }
+  },
+  {
+    "company": "Nike",
+    "domain": "nike.com",
+    "signal": "no GTM hiring signal detected",
+    "has_signal": false,
+    "evidence_urls": [
+      "https://twitter.com/dieworkwear/status/1909741170953273353",
+      "https://www.nike.com/robots.txt",
+      "https://www.nytimes.com/interactive/2018/07/18/upshot/nike-vaporfly-shoe-strava.html",
+      "https://nike.com"
+    ],
+    "dossier_summary": "Nike — Nike. Just Do It. Nike IN No GTM roles detected.",
+    "draft_dm": "Love how Nike describes itself as \"Nike. Just Do It. Nike IN\"—it really highlights your localized focus on the Indian market. As you expand this regional digital footprint, delivering a frictionless, hyper-localized e-commerce experience is likely a top priority. We help global retail brands optimize checkout conversions and payment success rates specifically for Indian consumers. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_source": "webcmd-gemini",
+    "status": "drafted",
+    "timestamp": "2026-07-18T09:14:36.263Z",
+    "stages": {
+      "careers": {
+        "source": "failed",
+        "duration_ms": 7540,
+        "error": "no public careers data found for nike.com (no Greenhouse/Lever/Ashby board detected)"
+      },
+      "about": {
+        "source": "live",
+        "duration_ms": 2636,
+        "error": null
+      },
+      "enrichment": {
+        "source": "live",
+        "duration_ms": 1378
+      },
+      "draft": {
+        "source": "webcmd-gemini",
+        "duration_ms": 6384
+      }
+    }
   }
 ]

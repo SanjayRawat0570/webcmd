@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-18T09:23:14.928Z",
+  "generated_at": "2026-07-18T09:29:23.928Z",
   "companies": [
     {
       "domain": "groww.in",
@@ -40,10 +40,18 @@
       "speedup": null,
       "cached_run_count": 0,
       "est_tokens_saved": 0
+    },
+    {
+      "domain": "swiggy.com",
+      "first_live_ms": 11564,
+      "fastest_cached_ms": null,
+      "speedup": null,
+      "cached_run_count": 0,
+      "est_tokens_saved": 0
     }
   ],
   "total_cached_runs": 7,
-  "total_runs": 22,
+  "total_runs": 24,
   "est_total_tokens_saved": 126000,
   "est_total_usd_saved": 0.38,
   "note": "Estimate only — illustrates the \"record once, execute forever\" story; webcmd itself is not token-metered."

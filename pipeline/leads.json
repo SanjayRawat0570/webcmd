@@ -253,5 +253,42 @@
         "duration_ms": 6384
       }
     }
+  },
+  {
+    "company": "Swiggy",
+    "domain": "swiggy.com",
+    "signal": "no GTM hiring signal detected",
+    "has_signal": false,
+    "evidence_urls": [
+      "https://swiggysales.tumblr.com/post/163409582196/swiggy-a-house-of-cards",
+      "https://swiggysales.tumblr.com/post/163409582196/swiggy-a-house-of-cards/amp",
+      "https://techcrunch.com/2024/11/12/swiggy-debut-fuels-indias-food-quick-commerce-wars/",
+      "https://swiggy.com"
+    ],
+    "dossier_summary": "swiggy.com —  No GTM roles detected.",
+    "draft_dm": "Hi [Name], I’ve been following your work scaling Instamart. Swiggy is a company we researched because of how you handle hyper-local delivery logistics. We’ve been helping brands optimize dispatch efficiency during peak hours. \n\nWould you be open to a casual, 10-minute chat next week to see if our approach might be helpful for your team?",
+    "draft_source": "gemini-api",
+    "status": "drafted",
+    "timestamp": "2026-07-18T09:28:51.222Z",
+    "stages": {
+      "careers": {
+        "source": "failed",
+        "duration_ms": 2625,
+        "error": "no public careers data found for swiggy.com (no Greenhouse/Lever/Ashby board detected)"
+      },
+      "about": {
+        "source": "failed",
+        "duration_ms": 1023,
+        "error": "could not fetch homepage for swiggy.com (network error or site blocked anonymous access)"
+      },
+      "enrichment": {
+        "source": "live",
+        "duration_ms": 1245
+      },
+      "draft": {
+        "source": "gemini-api",
+        "duration_ms": 5252
+      }
+    }
   }
 ]

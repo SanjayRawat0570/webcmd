@@ -16,28 +16,28 @@
       "https://the-ken.com/newsletters/two-by-two/groww-beat-every-odd-to-get-here-now-what/"
     ],
     "dossier_summary": "Groww — Groww - Online Demat, Trading and Direct Mutual Fund Investment in India 6 GTM role(s) open.",
-    "draft_dm": "Noticed Groww is expanding its GTM team with 6 new roles right now, including the Associate - Content (Digest) position. With that focus on scaling your audience reach, keeping your distribution channels automated and seamless is likely top of mind. We help fast-growing fintechs optimize their content performance analytics so new hires can hit the ground running with actionable insights. Worth a brief, casual chat next week to see if we might be a fit?",
-    "draft_source": "webcmd-gemini",
+    "draft_dm": "Hi [Name], saw that Groww is hiring 6 GTM roles right now, including \"Associate - Content (Digest)\"—congrats on the momentum! Scaling a GTM engine comes with a lot of moving parts. We help teams ramp new hires faster and keep messaging consistent. \n\nWould you be open to a brief, casual chat next week to see if we might be a helpful resource for your expansion?",
+    "draft_source": "cached",
     "status": "drafted",
-    "timestamp": "2026-07-18T08:03:00.145Z",
+    "timestamp": "2026-07-18T08:37:49.597Z",
     "stages": {
       "careers": {
         "source": "cached",
-        "duration_ms": 1757,
+        "duration_ms": 2,
         "error": null
       },
       "about": {
-        "source": "live",
-        "duration_ms": 1768,
+        "source": "cached",
+        "duration_ms": 2,
         "error": null
       },
       "enrichment": {
-        "source": "live",
-        "duration_ms": 1813
+        "source": "cached",
+        "duration_ms": 2
       },
       "draft": {
-        "source": "webcmd-gemini",
-        "duration_ms": 6136
+        "source": "cached",
+        "duration_ms": 1
       }
     }
   },
@@ -117,10 +117,10 @@
       "https://hoppscotch.io/"
     ],
     "dossier_summary": "Postman — Postman: The World's Leading API Platform | Sign Up for Free 64 GTM role(s) open. Latest post: \"Postman Live Sessions for Pair Debugging APIs\".",
-    "draft_dm": "Noticed Postman is massively expanding the GTM team with 64 new roles right now, including the Account Development Representative position. With that level of rapid scale, keeping your new reps equipped with high-intent pipeline data is likely top of mind. We help developer-facing platforms pinpoint high-value accounts early so outbound teams hit the ground running. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_dm": "Hi [Name], I noticed Postman is hiring 64 GTM roles right now, including \"Account Development Representative\". Huge congrats on the growth! Ramping that many new reps at once is a massive undertaking. We help teams streamline training so new hires hit quota faster. Would you be open to a quick, casual chat next week to see if we can help ease that transition?",
     "draft_source": "cached",
     "status": "drafted",
-    "timestamp": "2026-07-18T08:02:39.575Z",
+    "timestamp": "2026-07-18T08:37:49.829Z",
     "stages": {
       "careers": {
         "source": "cached",
@@ -129,12 +129,12 @@
       },
       "about": {
         "source": "cached",
-        "duration_ms": 1,
+        "duration_ms": 2,
         "error": null
       },
       "enrichment": {
         "source": "cached",
-        "duration_ms": 2
+        "duration_ms": 1
       },
       "draft": {
         "source": "cached",
@@ -155,10 +155,10 @@
       "https://techcrunch.com/2023/04/23/walmart-backed-phonepe-set-to-challenge-googles-dominance-with-app-store-in-india/"
     ],
     "dossier_summary": "PhonePe — PhonePe: UPI Payments, Investment, Insurance, Recharges, DTH & More 2 GTM role(s) open.",
-    "draft_dm": "Noticed PhonePe is expanding its GTM team with 2 new roles right now, including an AI Creative Lead. It’s exciting to see you blending AI with your growth strategy. With that focus on scaling next-gen marketing, optimizing your creative asset workflow is likely top of mind. We help enterprise fintechs automate localized campaign production at scale. Worth a brief, casual chat next week to see if we might be a fit?",
+    "draft_dm": "Hi [Name], I saw that PhonePe is hiring 2 GTM roles right now, including \"AI Creative Lead\"—such an exciting direction. Since you're expanding the team, I wanted to share how we help consumer brands scale their creative production and localization using AI. It might be a helpful resource for your new hires as they onboard. Would you be open to a quick, casual chat next week to share some ideas?",
     "draft_source": "cached",
     "status": "drafted",
-    "timestamp": "2026-07-18T08:02:39.718Z",
+    "timestamp": "2026-07-18T08:37:50.016Z",
     "stages": {
       "careers": {
         "source": "cached",
@@ -176,7 +176,7 @@
       },
       "draft": {
         "source": "cached",
-        "duration_ms": 1
+        "duration_ms": 2
       }
     }
   }
